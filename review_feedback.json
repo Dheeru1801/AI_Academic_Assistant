@@ -1,0 +1,53 @@
+{
+  "topics": [
+    "Interest in consulting firm",
+    "Externship opportunities",
+    "Team management experience",
+    "Consulting club leadership",
+    "Company goals for 2025"
+  ],
+  "per_speaker_feedback": {
+    "SPEAKER_00": {
+      "short_summary": "Discussed prior consulting experience at BCG, presidency of the university Consulting Club, motivations for joining the firm, externship interest, and experience managing a 15‑person technical team.",
+      "strengths": [
+        "Clear articulation of motivations",
+        "Demonstrated leadership in a student club",
+        "Experience coordinating cross‑functional teams"
+      ],
+      "improvements": [
+        "Provide concrete examples of externship benefits",
+        "Clarify how past experiences translate to the firm’s needs",
+        "Ask more probing questions about the firm’s future"
+      ],
+      "possible_action_items": [
+        "Prepare specific externship scenarios to discuss",
+        "Research the firm’s 2025 strategic goals",
+        "Draft follow‑up questions about team structure"
+      ]
+    },
+    "SPEAKER_01": {
+      "short_summary": "Asked the question, \"Why exactly are you interested in interviewing with our consulting firm?\"",
+      "strengths": [
+        "Prompted the interviewee to explain motivations",
+        "Focused on eliciting specific reasons"
+      ],
+      "improvements": [
+        "Follow up with deeper questions about fit",
+        "Encourage the interviewee to link experience to firm values",
+        "Provide context for the question to guide the response"
+      ],
+      "possible_action_items": [
+        "Prepare follow‑up prompts based on the interviewee’s answer",
+        "Clarify what the firm values most in candidates"
+      ]
+    }
+  },
+  "overall_recs": [
+    "Encourage interviewees to give concrete, example‑driven answers.",
+    "Ask clarifying questions to deepen understanding of motivations.",
+    "Prepare questions about the firm’s strategic goals and externship structure.",
+    "Balance the dialogue so both parties ask and answer questions.",
+    "Follow up on any unanswered questions in a post‑meeting summary."
+  ],
+  "confidence": "medium"
+}

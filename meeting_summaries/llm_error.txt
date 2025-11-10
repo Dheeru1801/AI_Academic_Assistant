@@ -1,0 +1,3 @@
+Error calling LLM: HTTPSConnectionPool(host='api.groq.ai', port=443): Max retries exceeded with url: /v1/models/llama3-8b-8192/outputs (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019F3EA64740>: Failed to resolve 'api.groq.ai' ([Errno 11001] getaddrinfo failed)"))
+
+Prompt saved in last_prompt.txt
